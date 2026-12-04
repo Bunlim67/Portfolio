@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ly Bunlim | Web Developer & IT Specialist</title>
+    <meta name="description" content="Portfolio of Ly Bunlim, Computer Science & TVET student passionate about frontend web development, modern UI/UX, and IT infrastructure.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="site-header" id="siteHeader">
+        <nav class="container nav-wrapper">
+            <a href="#home" class="brand-logo">
+                <span class="logo-code">&lt;/&gt;</span>
+                <span class="logo-text">BUNLIM<span class="text-blue">.DEV</span></span>
+            </a>
+            
+            <div class="nav-link" id="navLink">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#skill">Skills</a>
+                <a href="#project">Projects</a>
+                <a href="#service">Services</a>
+                <a href="#contact" class="mobile-contact-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch theme" title="Toggle Light / Dark mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="#contact" class="contact-btn">Let's Talk <i class="fa-solid fa-arrow-right"></i></a>
+                <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    <span>Available for Internship & Projects</span>
+                </div>
+                <h1 class="hero-name">Hi, I'm <span class="gradient-text">LY BUNLIM</span></h1>
+                <h2 class="hero-skill">
+                    <span class="hero-subtitle-prefix">I build </span>
+                    <span class="hero-role-text" id="roleText">modern, responsive websites</span>
+                </h2>
+                <p class="hero-info">
+                    Computer Science student at <strong>Western University</strong> and TVET student at <strong>NIB</strong>, specializing in Digital Technology Installation and Implementation. Passionate about turning clean designs into high-performance, responsive digital experiences.
+                </p>
+
+                <div class="hero-action">
+                    <a href="#project" class="btn-primary">
+                        <span>Explore My Work</span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <span>Let's Talk</span>
+                        <i class="fa-regular fa-comment-dots"></i>
+                    </a>
+                </div>
+
+                <!-- Social Links -->
+                <div class="hero-social">
+                    <span class="social-label">Follow me:</span>
+                    <div class="social-icons">
+                        <a href="https://github.com/bunlim67" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://t.me/lybunlim" target="_blank" rel="noopener noreferrer" aria-label="Telegram Profile" title="Telegram">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+                        <a href="mailto:lybunlim67@gmail.com" aria-label="Email Me" title="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="tel:+855964269105" aria-label="Call Me" title="Phone">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card-wrapper">
+                    <div class="visual-glow"></div>
+                    <img src="assets/coding.png" alt="Ly Bunlim coding and web development" class="hero-img">
+                    <div class="floating-pill pill-top">
+                        <i class="fa-brands fa-react text-blue"></i>
+                        <span>Clean Code & UI</span>
+                    </div>
+                    <div class="floating-pill pill-bottom">
+                        <i class="fa-solid fa-bolt text-warning"></i>
+                        <span>Fast & Responsive</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container about-grid">
+            <div class="about-image-wrapper">
+                <div class="about-img-box">
+                    <img src="assets/aboutme.png" alt="About Ly Bunlim" class="about-img">
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div class="section-tag">ABOUT ME</div>
+                <h2 class="about-title">Dedicated to crafting clean code & modern interfaces</h2>
+                <p class="about-dis1">
+                    Hello! I'm <strong>Ly Bunlim</strong>, currently pursuing my Computer Science degree at Western University and TVET training at the National Institute of Business (NIB).
+                </p>
+                <p class="about-dis2">
+                    My focus lies at the intersection of frontend engineering, responsive design, and practical IT infrastructure. I enjoy tackling real-world problems through clean architecture, continuous learning, and thoughtful user experiences.
+                </p>
+
+                <!-- Stat Counters -->
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Web Projects Built</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">2+</span>
+                        <span class="stat-label">Years of Study</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Eagerness to Learn</span>
+                    </div>
+                </div>
+
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fa-solid fa-palette"></i></div>
+                        <div>
+                            <h4>Thoughtful Design</h4>
+                            <p>Modern typography, responsive layouts, and accessible interfaces.</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fa-solid fa-code"></i></div>
+                        <div>
+                            <h4>Maintainable Code</h4>
+                            <p>Structured, reusable, and easy-to-read HTML, CSS, and JavaScript.</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div>
+                            <h4>Constant Learning</h4>
+                            <p>Always exploring modern frameworks, developer tools, and best practices.</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fa-solid fa-rocket"></i></div>
+                        <div>
+                            <h4>Real-World Impact</h4>
+                            <p>Focused on functional software that solves practical daily problems.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-action">
+                    <a href="#service" class="btn-primary">
+                        <span>Discover My Services</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills and Technology -->
+    <section class="skill-section" id="skill">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">SKILLS & TECH</div>
+                <h2 class="section-title">Tools & Technologies I Work With</h2>
+                <p class="section-dis">The foundational languages, tools, and technical skills I use to build reliable digital solutions.</p>
+                
+                <!-- Category Filter Buttons -->
+                <div class="skill-filter-tabs">
+                    <button type="button" class="skill-tab active" data-filter="all">All Skills</button>
+                    <button type="button" class="skill-tab" data-filter="frontend">Frontend</button>
+                    <button type="button" class="skill-tab" data-filter="language">Languages & DB</button>
+                    <button type="button" class="skill-tab" data-filter="it-tools">IT & Tools</button>
+                </div>
+            </div>
+
+            <!-- Skill Grid -->
+            <div class="skill-grid" id="skillGrid">
+                <!-- Frontend Skills -->
+                <div class="skill-card" data-category="frontend">
+                    <div class="skill-icon-wrapper html-icon">
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <h3 class="skill-name">HTML5</h3>
+                    <span class="skill-badge">Semantic Web</span>
+                </div>
+
+                <div class="skill-card" data-category="frontend">
+                    <div class="skill-icon-wrapper css-icon">
+                        <i class="fa-brands fa-css3-alt"></i>
+                    </div>
+                    <h3 class="skill-name">CSS3</h3>
+                    <span class="skill-badge">Flexbox & Grid</span>
+                </div>
+
+                <div class="skill-card" data-category="frontend">
+                    <div class="skill-icon-wrapper js-icon">
+                        <i class="fa-brands fa-square-js"></i>
+                    </div>
+                    <h3 class="skill-name">JavaScript</h3>
+                    <span class="skill-badge">DOM & ES6+</span>
+                </div>
+
+                <div class="skill-card" data-category="frontend">
+                    <div class="skill-icon-wrapper react-icon">
+                        <i class="fa-brands fa-react"></i>
+                    </div>
+                    <h3 class="skill-name">React JS</h3>
+                    <span class="skill-badge">Component UI</span>
+                </div>
+
+                <!-- Languages & DB -->
+                <div class="skill-card" data-category="language">
+                    <div class="skill-icon-wrapper cpp-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="skill-name">C / C++</h3>
+                    <span class="skill-badge">Algorithms</span>
+                </div>
+
+                <div class="skill-card" data-category="language">
+                    <div class="skill-icon-wrapper db-icon">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3 class="skill-name">Database</h3>
+                    <span class="skill-badge">SQL Basics</span>
+                </div>
+
+                <!-- IT & Tools -->
+                <div class="skill-card" data-category="it-tools">
+                    <div class="skill-icon-wrapper network-icon">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="skill-name">Networking</h3>
+                    <span class="skill-badge">LAN & Protocols</span>
+                </div>
+
+                <div class="skill-card" data-category="it-tools">
+                    <div class="skill-icon-wrapper ms-icon">
+                        <i class="fa-brands fa-microsoft"></i>
+                    </div>
+                    <h3 class="skill-name">MS Office</h3>
+                    <span class="skill-badge">Productivity</span>
+                </div>
+
+                <div class="skill-card" data-category="it-tools">
+                    <div class="skill-icon-wrapper github-icon">
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                    <h3 class="skill-name">GitHub</h3>
+                    <span class="skill-badge">Version Control</span>
+                </div>
+
+                <div class="skill-card" data-category="it-tools">
+                    <div class="skill-icon-wrapper it-icon">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="skill-name">IT Support</h3>
+                    <span class="skill-badge">Troubleshooting</span>
+                </div>
+
+                <div class="skill-card" data-category="it-tools">
+                    <div class="skill-icon-wrapper google-icon">
+                        <i class="fa-brands fa-google"></i>
+                    </div>
+                    <h3 class="skill-name">Google Workspace</h3>
+                    <span class="skill-badge">Cloud Tools</span>
+                </div>
+
+                <div class="skill-card" data-category="frontend">
+                    <div class="skill-icon-wrapper design-icon">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <h3 class="skill-name">UI Design</h3>
+                    <span class="skill-badge">Figma & Wireframe</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Portfolio Section -->
+    <section class="project-section" id="project">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">PROJECT PORTFOLIO</div>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-dis">A curated showcase of real web applications, responsive prototypes, and interactive interfaces.</p>
+            </div>
+
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-thumbnail">
+                        <img src="assets/khmer fashion shop.png" alt="Khmer Fashion Shop Project Preview">
+                        <div class="project-overlay">
+                            <a href="https://bunlim67.github.io/Khmer-Fashion-Shop/" target="_blank" rel="noopener noreferrer" class="overlay-link" title="Open Live Site">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">E-Commerce & Fashion</span>
+                            <h3 class="project-name">Khmer Fashion Shop</h3>
+                            <p class="project-detail">
+                                An online shopping prototype showcasing traditional and modern Cambodian apparel with interactive product cards, price filtering, and mobile-ready layout.
+                            </p>
+                            <div class="project-tech-list">
+                                <span class="project-tech">HTML5</span>
+                                <span class="project-tech">CSS3</span>
+                                <span class="project-tech">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://bunlim67.github.io/Khmer-Fashion-Shop/" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="Visit Khmer Fashion Shop live site">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-thumbnail">
+                        <img src="assets/techzone.png" alt="TechZone Electronics Project Preview">
+                        <div class="project-overlay">
+                            <a href="https://bunlim67.github.io/TECHZONE1/" target="_blank" rel="noopener noreferrer" class="overlay-link" title="Open Live Site">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">Electronics & Tech</span>
+                            <h3 class="project-name">TechZone Electronics</h3>
+                            <p class="project-detail">
+                                A dynamic gadget store landing page featuring gaming rigs, accessories, modern promotion banners, and responsive multi-column product grids.
+                            </p>
+                            <div class="project-tech-list">
+                                <span class="project-tech">HTML5</span>
+                                <span class="project-tech">CSS Grid</span>
+                                <span class="project-tech">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://bunlim67.github.io/TECHZONE1/" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="Visit TechZone live site">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-thumbnail">
+                        <img src="assets/login.png" alt="Sign In and Sign Up Portal Project Preview">
+                        <div class="project-overlay">
+                            <a href="https://bunlim67.github.io/Final-Exam/signup.html" target="_blank" rel="noopener noreferrer" class="overlay-link" title="Open Live Site">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">UI / UX & Auth</span>
+                            <h3 class="project-name">Login & Sign-Up Portal</h3>
+                            <p class="project-detail">
+                                An authentication interface featuring seamless switching between Sign-In and Registration, client-side input validation, and modern glassmorphic inputs.
+                            </p>
+                            <div class="project-tech-list">
+                                <span class="project-tech">HTML5</span>
+                                <span class="project-tech">CSS3</span>
+                                <span class="project-tech">Form Validation</span>
+                            </div>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://bunlim67.github.io/Final-Exam/signup.html" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="Visit Login portal live site">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="service-section" id="service">
+        <div class="container service-grid">
+            <div class="service-left">
+                <div class="section-tag">SERVICES</div>
+                <div class="sevice-icon-wrap">
+                    <i class="fa-solid fa-hands-holding-circle"></i>
+                </div>
+                <h2 class="service-title">How I Can Help You</h2>
+                <p class="service-lead">
+                    Combining frontend web development knowledge with hands-on digital technology support to deliver reliable and practical solutions.
+                </p>
+                <a href="#contact" class="btn-primary service-cta-btn">
+                    <span>Discuss Your Project</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="service-list">
+                <div class="service-item">
+                    <div class="service-item-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <div class="service-item-content">
+                        <h3 class="service-item-title">Frontend Web Development</h3>
+                        <p class="service-item-dis">
+                            Crafting clean, responsive, and mobile-friendly websites using modern HTML5, CSS3, JavaScript, and React. Focused on performance, cross-browser compatibility, and intuitive navigation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-item-icon">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <div class="service-item-content">
+                        <h3 class="service-item-title">IT Support & System Setup</h3>
+                        <p class="service-item-dis">
+                            Hardware diagnostics, operating system installation (Windows & Linux), driver setup, peripheral maintenance, and computer troubleshooting to keep your workplace running smoothly.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-item-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div class="service-item-content">
+                        <h3 class="service-item-title">Networking & Web Maintenance</h3>
+                        <p class="service-item-dis">
+                            Local network configuration (LAN/Wi-Fi router setup), website content updates, security best practices, and performance tuning for personal and small-business sites.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-card-box">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="section-tag">GET IN TOUCH</div>
+                        <h2 class="contact-title">Let's build something great together.</h2>
+                        <p class="contact-dis">
+                            Whether you have an internship opportunity, a freelance project, or simply want to connect, feel free to drop me a message!
+                        </p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-item">
+                                <div class="contact-detail-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span class="contact-detail-label">Email</span>
+                                    <a href="mailto:lybunlim67@gmail.com" class="detail-value">lybunlim67@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-detail-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span class="contact-detail-label">Location</span>
+                                    <span class="detail-value">Phnom Penh, Cambodia</span>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-detail-icon">
+                                    <i class="fa-brands fa-telegram"></i>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span class="contact-detail-label">Telegram</span>
+                                    <a href="https://t.me/lybunlim" target="_blank" rel="noopener noreferrer" class="detail-value">@lybunlim (096 426 9105)</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-detail-icon">
+                                    <i class="fa-solid fa-circle-check text-success"></i>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span class="contact-detail-label">Availability</span>
+                                    <span class="detail-value">Open for Internships & Projects</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrap">
+                        <form id="portfolioContactForm" class="contact-form" novalidate>
+                            <h3 class="form-title">Send a Message</h3>
+                            
+                            <div class="form-group">
+                                <label for="contactName">Your Name <span class="required">*</span></label>
+                                <input type="text" id="contactName" name="name" class="form-control" placeholder="e.g. John Doe" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactEmail">Your Email <span class="required">*</span></label>
+                                <input type="email" id="contactEmail" name="email" class="form-control" placeholder="e.g. johndoe@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactSubject">Subject <span class="required">*</span></label>
+                                <input type="text" id="contactSubject" name="subject" class="form-control" placeholder="Project Inquiry / Job Opportunity" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactMessage">Message <span class="required">*</span></label>
+                                <textarea id="contactMessage" name="message" class="form-control" rows="4" placeholder="Tell me about your idea or project..." required></textarea>
+                            </div>
+
+                            <button class="btn-form-submit" type="submit" id="submitBtn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+
+                            <div class="form-status" id="formStatus" role="alert" style="display: none;"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Watermark Section -->
+    <section class="watermark-section" aria-hidden="true">
+        <div class="container">
+            <p class="watermark"><i>PORTFOLIO</i></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p class="footer-text">
+                &copy; <span id="currentYear">2026</span> Designed & Developed by <strong>Ly Bunlim</strong>. All rights reserved.
+            </p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#project">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
